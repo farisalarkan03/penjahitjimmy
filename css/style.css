@@ -96,6 +96,18 @@ h1 em, h2 em {
 }
 .skip-link:focus { top: 16px; }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 24px; }
 
 /* ---------- Eyebrow dengan titik hijau ---------- */
@@ -234,7 +246,8 @@ h1 em, h2 em {
   display: grid; place-items: center;
   flex: 0 0 38px;
 }
-.brand-mark svg { width: 78%; height: 78%; }
+.brand-mark svg,
+.brand-mark img { width: 78%; height: 78%; object-fit: contain; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.08; }
 .brand-name {
   font-size: 0.92rem;
@@ -372,7 +385,8 @@ h1 em, h2 em {
 .trust-icon + .trust-icon { margin-left: -8px; }
 .trust-icon-lime { background: var(--lime); color: var(--ink); }
 .trust-icon-white { background: var(--white); color: var(--forest); }
-.trust-icon svg { width: 16px; height: 16px; }
+.trust-icon svg,
+.trust-icon img { width: 16px; height: 16px; object-fit: contain; }
 .trust-stars {
   display: flex; align-items: center; gap: 6px;
   font-size: 0.78rem; color: #F5B82E;
@@ -908,7 +922,8 @@ h1 em, h2 em {
   background: var(--ink); color: var(--lime);
   display: grid; place-items: center;
 }
-.checklist-brand svg { width: 76%; height: 76%; }
+.checklist-brand svg,
+.checklist-brand img { width: 76%; height: 76%; object-fit: contain; }
 .checklist-stars { font-size: 0.72rem; color: #F5B82E; letter-spacing: 1px; }
 .checklist-title { font-size: 0.96rem; font-weight: 700; color: var(--ink); margin-bottom: 10px; }
 .checklist-items { display: flex; flex-direction: column; gap: 7px; }
@@ -1038,6 +1053,87 @@ h1 em, h2 em {
 .lb-prev { left: 24px; }
 .lb-next { right: 24px; }
 .lb-close:hover, .lb-nav:hover { background: var(--lime); color: var(--ink); border-color: var(--lime); }
+
+/* =========================================================
+   7B. PERTANYAAN UMUM (FAQ) & HALAMAN LEGAL
+========================================================= */
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.faq-item {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+.faq-item[open] {
+  border-color: rgba(22, 33, 20, 0.2);
+  box-shadow: 0 12px 28px rgba(16, 26, 14, 0.06);
+}
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: '+';
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  display: grid; place-items: center;
+  font-size: 1rem;
+  font-weight: 600;
+  flex: 0 0 26px;
+  transition: background 0.25s, transform 0.25s;
+}
+.faq-item[open] summary::after {
+  content: '−';
+  background: var(--lime);
+}
+.faq-item p {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+}
+.footer-legal a:hover { color: var(--green-dot); }
+
+.legal-page {
+  min-height: 100vh;
+  background: var(--surface);
+  padding: 48px 0 72px;
+}
+.legal-container { max-width: 780px; }
+.legal-card {
+  margin-top: 24px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 44px 40px;
+}
+.legal-card h1 { font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 8px; }
+.legal-date { font-size: 0.85rem; color: var(--muted-2); margin-bottom: 28px; }
+.legal-card h2 { font-size: 1.15rem; font-weight: 600; margin: 24px 0 8px; }
+.legal-card p { font-size: 0.95rem; line-height: 1.7; color: var(--muted); }
+.legal-link { color: var(--ink); font-weight: 600; text-decoration: underline; }
 
 /* =========================================================
    8. LOKASI & KONTAK (DARK ROUNDED CARD)
@@ -1350,6 +1446,8 @@ h1 em, h2 em {
   .service-card { flex: 0 0 82vw; min-height: 390px; }
 
   .bento-process { grid-template-columns: 1fr; gap: 16px; }
+  .faq-grid { grid-template-columns: 1fr; }
+  .legal-card { padding: 28px 22px; }
   .bento-step-1 { grid-template-columns: 1fr; }
   .bento-step-2, .bento-step-3 { grid-column: auto; }
   .bento-step-4 { grid-template-columns: 1fr; padding: 24px 20px; }

@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- META SEO -->
   <title>Penjahit Jimmy | Tailor &amp; Konveksi di Bandar Lampung</title>
   <meta name="description" content="Jahit jas, kemeja, kebaya, seragam, dan permak di Langkapura, Bandar Lampung sejak 2001. Diukur langsung dan rapi. Konsultasi via WA." />
   <link rel="canonical" href="https://penjahitjimmy.pages.dev/" />
   <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://penjahitjimmy.pages.dev/llms.txt" />
   <meta name="theme-color" content="#162114" />
+  <meta name="geo.region" content="ID-LA" />
+  <meta name="geo.placename" content="Bandar Lampung" />
+  <meta name="geo.position" content="-5.3879873;105.2234358" />
+  <meta name="ICBM" content="-5.3879873, 105.2234358" />
   <link rel="icon" type="image/svg+xml" href="img/logo.svg" />
-
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="id_ID" />
   <meta property="og:site_name" content="Penjahit Jimmy" />
@@ -22,25 +22,17 @@
   <meta property="og:image" content="https://penjahitjimmy.pages.dev/img/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Penjahit Jimmy Tailor &amp; Konveksi Bandar Lampung sejak 2001" />
-
-  <!-- Twitter Card -->
+  <meta property="og:image:alt" content="Penjahit Jimmy Tailor dan Konveksi Bandar Lampung sejak 2001" />
+  <meta property="article:modified_time" content="2026-12-31T16:30:00+07:00" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Penjahit Jimmy | Tailor &amp; Konveksi di Bandar Lampung" />
   <meta name="twitter:description" content="Jahit jas, kemeja, kebaya, seragam, dan permak di Langkapura, Bandar Lampung sejak 2001." />
   <meta name="twitter:image" content="https://penjahitjimmy.pages.dev/img/og-image.jpg" />
-
-  <!-- LCP Preload -->
   <link rel="preload" as="image" href="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&amp;fit=crop&amp;w=1600&amp;q=80&amp;fm=webp" fetchpriority="high" />
-
-  <!-- Google Fonts: Plus Jakarta Sans & Instrument Serif Italic -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
   <link rel="stylesheet" href="css/style.css" />
-
-  <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -51,7 +43,12 @@
         "url": "https://penjahitjimmy.pages.dev/",
         "name": "Penjahit Jimmy",
         "description": "Tailor & Konveksi di Langkapura, Bandar Lampung sejak 2001.",
-        "inLanguage": "id-ID"
+        "inLanguage": "id-ID",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://penjahitjimmy.pages.dev/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
       },
       {
         "@type": "LocalBusiness",
@@ -64,6 +61,9 @@
         "foundingDate": "2001",
         "telephone": "+6281367623939",
         "priceRange": "$$",
+        "openingHours": "Mo-Su 08:00-17:00",
+        "areaServed": "Bandar Lampung",
+        "hasMap": "https://maps.app.goo.gl/DY1T4GGZCp5JcJGq8",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Jl. Purnawirawan No. 11, LK. III, Langkapura",
@@ -96,13 +96,10 @@
 <body>
   <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
 
-  <!-- ==================================================
-       1. FLOATING HEADER / NAVIGASI
-  =================================================== -->
   <header class="header" id="header">
     <div class="header-bar">
       <a href="#beranda" class="brand">
-        <span class="brand-mark"><svg aria-hidden="true"><use href="#logo-mark" /></svg></span>
+        <span class="brand-mark"><img src="img/logo-lime.svg" width="44" height="44" fetchpriority="high" alt="" aria-hidden="true" /></span>
         <span class="brand-text">
           <span class="brand-name">PENJAHIT JIMMY</span>
           <span class="brand-sub">Tailor &amp; Konveksi</span>
@@ -117,7 +114,6 @@
         <a href="#portofolio" class="nav-link">Portofolio</a>
         <a href="#kontak" class="nav-link">Kontak</a>
 
-        <!-- CTA khusus mobile drawer -->
         <div class="nav-mobile-cta">
           <a href="https://wa.me/6281367623939" target="_blank" rel="noopener" class="btn btn-lime btn-full" data-wa="umum">
             <span>Konsultasi via WhatsApp</span>
@@ -151,51 +147,44 @@
   </header>
 
   <main id="main-content">
-    <!-- ==================================================
-         2. HERO CARD (ROUNDED EDITORIAL + PHOTO SLIDER)
-    =================================================== -->
     <section class="hero-wrap" id="beranda" aria-label="Penjahit Jimmy, Tailor dan Konveksi">
       <div class="hero-card slider" id="slider">
-        <!-- GANTI GAMBAR: ubah src & alt -->
         <div class="slide active">
           <img
             src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&q=80&fm=webp"
             srcset="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=75&fm=webp 800w, https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&q=80&fm=webp 1600w"
-            sizes="100vw"
-            width="1600" height="1067"
-            fetchpriority="high"
+            sizes="100vw" width="360" height="240" fetchpriority="high"
             alt="Pria mengancingkan jas hitam yang pas di bahu" />
         </div>
         <div class="slide">
           <img
             src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1600&q=80&fm=webp"
-            width="1600" height="1067"
-            loading="lazy"
+            srcset="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=75&fm=webp 800w, https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1600&q=80&fm=webp 1600w"
+            sizes="100vw" width="360" height="240"
             alt="Deretan pakaian dan kain di ruang jahit" />
         </div>
         <div class="slide">
           <img
             src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=1600&q=80&fm=webp"
-            width="1600" height="1067"
-            loading="lazy"
+            srcset="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=75&fm=webp 800w, https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=1600&q=80&fm=webp 1600w"
+            sizes="100vw" width="360" height="240"
             alt="Detail kerah dan kancing jas formal" />
         </div>
         <div class="slide">
           <img
             src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=80&fm=webp"
-            width="1600" height="1067"
-            loading="lazy"
+            srcset="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=75&fm=webp 800w, https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=80&fm=webp 1600w"
+            sizes="100vw" width="360" height="240" loading="lazy"
             alt="Deretan pakaian tergantung rapi di gantungan" />
         </div>
 
         <div class="hero-overlay"></div>
 
         <div class="hero-inner">
-          <!-- Kolom Kiri Hero -->
           <div class="hero-left">
             <div class="hero-trust">
               <div class="trust-badges" aria-hidden="true">
-                <span class="trust-icon trust-icon-lime"><svg viewBox="0 0 7701 7701"><use href="#logo-mark" /></svg></span>
+                <span class="trust-icon trust-icon-lime"><img src="img/logo.svg" width="18" height="18" alt="" /></span>
                 <span class="trust-icon trust-icon-white"><svg viewBox="0 0 24 24"><use href="#icon-pin" /></svg></span>
               </div>
               <div class="trust-text">
@@ -234,7 +223,6 @@
             </div>
           </div>
 
-          <!-- Kolom Kanan Hero (Fakta & Kartu Pratinjau Glass) -->
           <div class="hero-right">
             <ul class="hero-checks">
               <li>
@@ -260,11 +248,16 @@
                 <div class="hero-swatches" aria-hidden="true">
                   <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=120&q=75&fm=webp" width="28" height="28" loading="lazy" alt="" />
                   <img src="https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=120&q=75&fm=webp" width="28" height="28" loading="lazy" alt="" />
-                  <img src="img/portfolio-busana-acara.webp" width="28" height="28" loading="lazy" alt="" />
+                  <img src="img/portfolio-busana-acara-sm.webp" width="28" height="28" loading="lazy" alt="" />
                 </div>
               </div>
-              <a href="#portofolio" class="hero-preview" aria-label="Lihat hasil jahitan Penjahit Jimmy">
-                <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=400&q=80&fm=webp" width="140" height="112" loading="lazy" alt="Detail jas formal berpotongan pas" />
+              <a href="#portofolio" class="hero-preview">
+                <img
+                  src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=400&q=80&fm=webp"
+                  srcset="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=280&q=75&fm=webp 280w, https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=400&q=80&fm=webp 400w"
+                  sizes="140px" width="140" height="112" loading="lazy"
+                  alt="Detail jas formal berpotongan pas" />
+                <span class="sr-only">Lihat hasil jahitan Penjahit Jimmy</span>
                 <span class="hero-preview-btn" aria-hidden="true">
                   <svg viewBox="0 0 16 16"><use href="#icon-arrow-tr" /></svg>
                 </span>
@@ -273,7 +266,6 @@
           </div>
         </div>
 
-        <!-- Kontrol Slider Minimalis -->
         <div class="slider-controls">
           <button class="slider-arrow" id="prevSlide" aria-label="Foto sebelumnya">
             <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-chevron-left" /></svg>
@@ -291,73 +283,62 @@
       </div>
     </section>
 
-    <!-- ==================================================
-         3. LOGO BRAND BAHAN & PERLENGKAPAN (SVG EKSTERNAL)
-         Semua 7 logo sudah berformat SVG di folder img/ sehingga
-         warna bisa diubah langsung pada atribut fill file SVG-nya.
-    =================================================== -->
     <section class="brands-section" aria-label="Merek bahan dan perlengkapan jahit">
       <div class="container">
         <div class="brands-marquee">
-          <div class="brands-track">
+          <div class="brands-track" id="brandsTrack">
             <div class="brands-group">
               <div class="brand-item" title="Maxistyle - Premium Quality Textile">
-                <img class="partner-svg" src="img/logo-maxistyle.svg" width="121" height="28" style="--logo-h: 28px;" loading="lazy" alt="Maxistyle" />
+                <img class="partner-svg" src="img/logo-maxistyle.svg" width="121" height="28" style="--logo-h: 28px;" loading="lazy" alt="Kain tekstil Maxistyle" />
               </div>
               <div class="brand-item" title="YKK - Little Parts. Big Difference.">
-                <img class="partner-svg" src="img/logo-ykk.svg" width="106" height="34" style="--logo-h: 34px;" loading="lazy" alt="YKK" />
+                <img class="partner-svg" src="img/logo-ykk.svg" width="106" height="34" style="--logo-h: 34px;" loading="lazy" alt="Ritsleting YKK Original" />
               </div>
               <div class="brand-item" title="YEE Professional Zipper">
-                <img class="partner-svg" src="img/logo-yee.svg" width="90" height="38" style="--logo-h: 38px;" loading="lazy" alt="YEE Zipper" />
+                <img class="partner-svg" src="img/logo-yee.svg" width="90" height="38" style="--logo-h: 38px;" loading="lazy" alt="Ritsleting YEE Professional Zipper" />
               </div>
               <div class="brand-item" title="Zhivago Newfeel">
-                <img class="partner-svg" src="img/logo-zhivago-newfeel.svg" width="115" height="36" style="--logo-h: 36px;" loading="lazy" alt="Zhivago Newfeel" />
+                <img class="partner-svg" src="img/logo-zhivago-newfeel.svg" width="115" height="36" style="--logo-h: 36px;" loading="lazy" alt="Kain tekstil Zhivago Newfeel" />
               </div>
               <div class="brand-item" title="Superfeel - Thermal Neutral Tech">
-                <img class="partner-svg" src="img/logo-superfeel.svg" width="118" height="29" style="--logo-h: 29px;" loading="lazy" alt="Superfeel" />
+                <img class="partner-svg" src="img/logo-superfeel.svg" width="118" height="29" style="--logo-h: 29px;" loading="lazy" alt="Kain tekstil Superfeel" />
               </div>
               <div class="brand-item" title="Lifestyle International">
-                <img class="partner-svg" src="img/logo-lifestyle.svg" width="113" height="38" style="--logo-h: 38px;" loading="lazy" alt="Lifestyle International" />
+                <img class="partner-svg" src="img/logo-lifestyle.svg" width="113" height="38" style="--logo-h: 38px;" loading="lazy" alt="Kain tekstil Lifestyle International" />
               </div>
               <div class="brand-item" title="Unione Espero American Drill #1616">
-                <img class="partner-svg" src="img/logo-unione.svg" width="74" height="44" style="--logo-h: 44px;" loading="lazy" alt="Unione American Drill" />
+                <img class="partner-svg" src="img/logo-unione.svg" width="74" height="44" style="--logo-h: 44px;" loading="lazy" alt="Kain seragam Unione American Drill" />
               </div>
-            </div>
-            <div class="brands-group brands-group-clone" aria-hidden="true">
-              <div class="brand-item"><img class="partner-svg" src="img/logo-maxistyle.svg" width="121" height="28" style="--logo-h: 28px;" loading="lazy" alt="" /></div>
-              <div class="brand-item"><img class="partner-svg" src="img/logo-ykk.svg" width="106" height="34" style="--logo-h: 34px;" loading="lazy" alt="" /></div>
-              <div class="brand-item"><img class="partner-svg" src="img/logo-yee.svg" width="90" height="38" style="--logo-h: 38px;" loading="lazy" alt="" /></div>
-              <div class="brand-item"><img class="partner-svg" src="img/logo-zhivago-newfeel.svg" width="115" height="36" style="--logo-h: 36px;" loading="lazy" alt="" /></div>
-              <div class="brand-item"><img class="partner-svg" src="img/logo-superfeel.svg" width="118" height="29" style="--logo-h: 29px;" loading="lazy" alt="" /></div>
-              <div class="brand-item"><img class="partner-svg" src="img/logo-lifestyle.svg" width="113" height="38" style="--logo-h: 38px;" loading="lazy" alt="" /></div>
-              <div class="brand-item"><img class="partner-svg" src="img/logo-unione.svg" width="74" height="44" style="--logo-h: 44px;" loading="lazy" alt="" /></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================================================
-         4. TENTANG KAMI (LAYOUT ASIMETRIS SEPERTI REFERENSI)
-    =================================================== -->
     <section class="section section-white" id="tentang">
       <div class="container">
         <div class="about-grid">
           <div class="about-aside reveal">
             <h2 class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Tentang Penjahit Jimmy</h2>
             <div class="about-thumb">
-              <!-- GANTI GAMBAR: foto toko / tim penjahit -->
-              <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=800&q=80&fm=webp" width="800" height="600" alt="Pria mengenakan jas formal berpotongan pas" loading="lazy" />
+              <img
+                src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=800&q=80&fm=webp"
+                srcset="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=480&q=75&fm=webp 480w, https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=800&q=80&fm=webp 800w"
+                sizes="(max-width: 1024px) 100vw, 310px" width="360" height="270"
+                alt="Pria mengenakan jas formal berpotongan pas" loading="lazy" />
             </div>
             <div class="about-socials" aria-label="Media sosial dan lokasi">
-              <a href="https://instagram.com/penjahitjimmy" data-instagram target="_blank" rel="noopener" aria-label="Instagram Penjahit Jimmy">
+              <a href="https://instagram.com/penjahitjimmy" data-instagram target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-ig" /></svg>
+                <span class="sr-only">Instagram Penjahit Jimmy</span>
               </a>
-              <a href="https://wa.me/6281367623939" target="_blank" rel="noopener" data-wa="umum" aria-label="WhatsApp Penjahit Jimmy">
+              <a href="https://wa.me/6281367623939" target="_blank" rel="noopener" data-wa="umum">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-wa" /></svg>
+                <span class="sr-only">WhatsApp Penjahit Jimmy</span>
               </a>
-              <a href="https://maps.app.goo.gl/DY1T4GGZCp5JcJGq8" data-maps target="_blank" rel="noopener" aria-label="Google Maps Penjahit Jimmy">
+              <a href="https://maps.app.goo.gl/DY1T4GGZCp5JcJGq8" data-maps target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-pin" /></svg>
+                <span class="sr-only">Lokasi Google Maps Penjahit Jimmy</span>
               </a>
             </div>
           </div>
@@ -397,9 +378,6 @@
       </div>
     </section>
 
-    <!-- ==================================================
-         5. LAYANAN KAMI (PHOTO-CARD CAROUSEL SEPERTI REFERENSI)
-    =================================================== -->
     <section class="section section-white section-services" id="layanan">
       <div class="container">
         <div class="section-bar reveal">
@@ -423,9 +401,12 @@
 
       <div class="services-rail-wrap">
         <div class="services-rail" id="servicesRail">
-          <!-- Layanan 1: Jas & Blazer Custom -->
           <article class="service-card reveal">
-            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80&fm=webp" width="800" height="1067" alt="Jas formal pria berpotongan pas" loading="lazy" />
+            <img
+              src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80&fm=webp"
+              srcset="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=480&q=75&fm=webp 480w, https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80&fm=webp 800w"
+              sizes="(max-width: 700px) 82vw, 326px" width="360" height="480"
+              alt="Jas formal pria berpotongan pas" loading="lazy" />
             <div class="service-card-shade"></div>
             <div class="service-card-top">
               <div class="service-tags">
@@ -446,9 +427,12 @@
             </div>
           </article>
 
-          <!-- Layanan 2: Kemeja Formal & Busana Acara -->
           <article class="service-card reveal">
-            <img src="https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=800&q=80&fm=webp" width="800" height="1067" alt="Kemeja formal lengan panjang" loading="lazy" />
+            <img
+              src="https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=800&q=80&fm=webp"
+              srcset="https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=480&q=75&fm=webp 480w, https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=800&q=80&fm=webp 800w"
+              sizes="(max-width: 700px) 82vw, 326px" width="360" height="480"
+              alt="Kemeja formal lengan panjang" loading="lazy" />
             <div class="service-card-shade"></div>
             <div class="service-card-top">
               <div class="service-tags">
@@ -468,9 +452,12 @@
             </div>
           </article>
 
-          <!-- Layanan 3: Kebaya & Busana Wanita -->
           <article class="service-card reveal">
-            <img src="img/portfolio-busana-acara.webp" width="864" height="1152" alt="Kebaya modern custom di manekin ruang jahit" loading="lazy" />
+            <img
+              src="img/portfolio-busana-acara.webp"
+              srcset="img/portfolio-busana-acara-sm.webp 480w, img/portfolio-busana-acara.webp 864w"
+              sizes="(max-width: 700px) 82vw, 326px" width="360" height="480"
+              alt="Kebaya modern custom di manekin ruang jahit" loading="lazy" />
             <div class="service-card-shade"></div>
             <div class="service-card-top">
               <div class="service-tags">
@@ -491,9 +478,12 @@
             </div>
           </article>
 
-          <!-- Layanan 4: Seragam & Konveksi -->
           <article class="service-card reveal">
-            <img src="img/portfolio-seragam-kantor.webp" width="864" height="1152" alt="Deretan kemeja seragam kantor tergantung rapi di gantungan" loading="lazy" />
+            <img
+              src="img/portfolio-seragam-kantor.webp"
+              srcset="img/portfolio-seragam-kantor-sm.webp 480w, img/portfolio-seragam-kantor.webp 864w"
+              sizes="(max-width: 700px) 82vw, 326px" width="360" height="480"
+              alt="Deretan kemeja seragam kantor tergantung rapi di gantungan" loading="lazy" />
             <div class="service-card-shade"></div>
             <div class="service-card-top">
               <div class="service-tags">
@@ -514,9 +504,12 @@
             </div>
           </article>
 
-          <!-- Layanan 5: Permak & Alterasi -->
           <article class="service-card reveal">
-            <img src="img/portfolio-permak.webp" width="864" height="1152" alt="Penjahit mengukur dan menyematkan jarum pentul untuk permak celana" loading="lazy" />
+            <img
+              src="img/portfolio-permak.webp"
+              srcset="img/portfolio-permak-sm.webp 480w, img/portfolio-permak.webp 864w"
+              sizes="(max-width: 700px) 82vw, 326px" width="360" height="480"
+              alt="Penjahit mengukur dan menyematkan jarum pentul untuk permak celana" loading="lazy" />
             <div class="service-card-shade"></div>
             <div class="service-card-top">
               <div class="service-tags">
@@ -540,9 +533,6 @@
       </div>
     </section>
 
-    <!-- ==================================================
-         6. PROSES KERJA (BENTO 4 LANGKAH SEPERTI REFERENSI)
-    =================================================== -->
     <section class="section section-surface" id="proses">
       <div class="container">
         <div class="section-bar reveal">
@@ -552,14 +542,14 @@
           </div>
           <div class="section-bar-right">
             <p class="section-note">Alur pengerjaan yang jelas dengan jadwal selesai disepakati sejak awal pemesanan.</p>
-            <a href="#kontak" class="circle-btn circle-btn-dark circle-btn-pill-down" aria-label="Menuju lokasi dan kontak">
+            <a href="#kontak" class="circle-btn circle-btn-dark circle-btn-pill-down">
               <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12m0 0l-4.5-4.5M10 16l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="sr-only">Menuju bagian lokasi dan kontak</span>
             </a>
           </div>
         </div>
 
         <div class="bento-process">
-          <!-- Step 01 -->
           <article class="bento-card bento-step-1 reveal">
             <div class="bento-copy">
               <span class="step-label">Langkah 01</span>
@@ -567,11 +557,14 @@
               <p>Ceritakan kebutuhan Anda lewat WhatsApp atau datang langsung ke toko: model, jenis acara, dan tanggal yang dituju.</p>
             </div>
             <div class="bento-photo-tall">
-              <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=80&fm=webp" width="800" height="533" alt="Konsultasi model dan kain di ruang jahit" loading="lazy" />
+              <img
+                src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=80&fm=webp"
+                srcset="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=480&q=75&fm=webp 480w, https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=80&fm=webp 800w"
+                sizes="(max-width: 1024px) 100vw, 380px" width="360" height="240"
+                alt="Konsultasi model dan kain di ruang jahit" loading="lazy" />
             </div>
           </article>
 
-          <!-- Step 02 -->
           <article class="bento-card bento-step-2 reveal">
             <div class="bento-copy">
               <span class="step-label">Langkah 02</span>
@@ -595,7 +588,6 @@
             </div>
           </article>
 
-          <!-- Step 03 -->
           <article class="bento-card bento-step-3 reveal">
             <div class="bento-copy">
               <span class="step-label">Langkah 03</span>
@@ -603,13 +595,21 @@
               <p>Anda mencoba pakaian sebelum penyelesaian akhir agar bagian yang kurang pas bisa langsung disesuaikan.</p>
             </div>
             <div class="bento-photo-wide">
-              <img src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80&fm=webp" width="800" height="533" alt="Detail kerah dan kancing jas saat fitting" loading="lazy" />
+              <img
+                src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80&fm=webp"
+                srcset="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=480&q=75&fm=webp 480w, https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80&fm=webp 800w"
+                sizes="(max-width: 1024px) 100vw, 380px" width="360" height="240"
+                alt="Detail kerah dan kancing jas saat fitting" loading="lazy" />
             </div>
           </article>
 
-          <!-- Step 04 -->
           <article class="bento-card bento-step-4 reveal">
-            <img class="bento-step-4-bg" src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=75&fm=webp" width="1000" height="667" alt="" aria-hidden="true" loading="lazy" />
+            <img
+              class="bento-step-4-bg"
+              src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=75&fm=webp"
+              srcset="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=600&q=75&fm=webp 600w, https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=75&fm=webp 1000w"
+              sizes="(max-width: 1024px) 100vw, 760px" width="360" height="240"
+              alt="" aria-hidden="true" loading="lazy" />
             <div class="bento-step-4-overlay"></div>
 
             <div class="step4-content">
@@ -625,7 +625,7 @@
 
             <div class="checklist-card" aria-hidden="true">
               <div class="checklist-head">
-                <span class="checklist-brand"><svg viewBox="0 0 7701 7701"><use href="#logo-mark" /></svg></span>
+                <span class="checklist-brand"><img src="img/logo-lime.svg" width="20" height="20" alt="" /></span>
                 <span class="checklist-stamp">SEJAK 2001</span>
               </div>
               <p class="checklist-title">Standar Kerapian</p>
@@ -641,9 +641,6 @@
       </div>
     </section>
 
-    <!-- ==================================================
-         7. PORTOFOLIO (FILTER + LIGHTBOX)
-    =================================================== -->
     <section class="section section-white" id="portofolio">
       <div class="container">
         <div class="section-bar reveal">
@@ -664,47 +661,47 @@
 
         <div class="gallery" id="gallery">
           <figure class="gallery-item reveal" data-category="custom">
-            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80&fm=webp" width="800" height="1067" alt="Jas formal pria berpotongan pas" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80&fm=webp" srcset="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=480&q=75&fm=webp 480w, https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80&fm=webp 800w" sizes="(max-width: 700px) 48vw, 33vw" width="360" height="480" alt="Jas formal pria berpotongan pas" loading="lazy" />
             <span class="gallery-tag">Jahit Custom</span>
             <figcaption>Jas Formal</figcaption>
           </figure>
           <figure class="gallery-item reveal" data-category="seragam">
-            <img src="img/portfolio-seragam-kantor.webp" width="864" height="1152" alt="Deretan kemeja seragam kantor rapi di gantungan kayu" loading="lazy" />
+            <img src="img/portfolio-seragam-kantor.webp" srcset="img/portfolio-seragam-kantor-sm.webp 480w, img/portfolio-seragam-kantor.webp 864w" sizes="(max-width: 700px) 48vw, 33vw" width="360" height="480" alt="Deretan kemeja seragam kantor rapi di gantungan kayu" loading="lazy" />
             <span class="gallery-tag">Seragam</span>
             <figcaption>Seragam Kantor</figcaption>
           </figure>
           <figure class="gallery-item reveal" data-category="permak">
-            <img src="img/portfolio-permak.webp" width="864" height="1152" alt="Tangan penjahit mengukur dan menyesuaikan ukuran celana bahan" loading="lazy" />
+            <img src="img/portfolio-permak.webp" srcset="img/portfolio-permak-sm.webp 480w, img/portfolio-permak.webp 864w" sizes="(max-width: 700px) 48vw, 33vw" width="360" height="480" alt="Tangan penjahit mengukur dan menyesuaikan ukuran celana bahan" loading="lazy" />
             <span class="gallery-tag">Permak</span>
             <figcaption>Penyesuaian Ukuran</figcaption>
           </figure>
           <figure class="gallery-item reveal" data-category="custom">
-            <img src="https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=800&q=80&fm=webp" width="800" height="1067" alt="Kemeja formal lengan panjang di manekin" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=800&q=80&fm=webp" srcset="https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=480&q=75&fm=webp 480w, https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=800&q=80&fm=webp 800w" sizes="(max-width: 700px) 48vw, 33vw" width="360" height="480" alt="Kemeja formal lengan panjang di manekin" loading="lazy" />
             <span class="gallery-tag">Jahit Custom</span>
             <figcaption>Kemeja Formal</figcaption>
           </figure>
           <figure class="gallery-item reveal" data-category="seragam">
-            <img src="img/portfolio-seragam-komunitas.webp" width="864" height="1152" alt="Kemeja seragam PDH komunitas berwarna hijau zaitun dan khaki" loading="lazy" />
+            <img src="img/portfolio-seragam-komunitas.webp" srcset="img/portfolio-seragam-komunitas-sm.webp 480w, img/portfolio-seragam-komunitas.webp 864w" sizes="(max-width: 700px) 48vw, 33vw" width="360" height="480" alt="Kemeja seragam PDH komunitas berwarna hijau zaitun dan khaki" loading="lazy" />
             <span class="gallery-tag">Seragam</span>
             <figcaption>Seragam Komunitas</figcaption>
           </figure>
           <figure class="gallery-item reveal" data-category="permak">
-            <img src="img/portfolio-ubah-model.webp" width="864" height="1152" alt="Penjahit menggunting pola kain menggunakan gunting kain dan kapur jahit" loading="lazy" />
+            <img src="img/portfolio-ubah-model.webp" srcset="img/portfolio-ubah-model-sm.webp 480w, img/portfolio-ubah-model.webp 864w" sizes="(max-width: 700px) 48vw, 33vw" width="360" height="480" alt="Penjahit menggunting pola kain menggunakan gunting kain dan kapur jahit" loading="lazy" />
             <span class="gallery-tag">Permak</span>
             <figcaption>Ubah Model</figcaption>
           </figure>
           <figure class="gallery-item reveal" data-category="custom">
-            <img src="img/portfolio-busana-acara.webp" width="864" height="1152" alt="Kebaya modern bordir pada manekin ruang jahit" loading="lazy" />
+            <img src="img/portfolio-busana-acara.webp" srcset="img/portfolio-busana-acara-sm.webp 480w, img/portfolio-busana-acara.webp 864w" sizes="(max-width: 700px) 48vw, 33vw" width="360" height="480" alt="Kebaya modern bordir pada manekin ruang jahit" loading="lazy" />
             <span class="gallery-tag">Jahit Custom</span>
             <figcaption>Busana Acara</figcaption>
           </figure>
           <figure class="gallery-item reveal" data-category="seragam">
-            <img src="img/portfolio-seragam-sekolah.webp" width="864" height="1152" alt="Seragam sekolah kemeja putih dengan celana dan rok biru dongker rapi di gantungan" loading="lazy" />
+            <img src="img/portfolio-seragam-sekolah.webp" srcset="img/portfolio-seragam-sekolah-sm.webp 480w, img/portfolio-seragam-sekolah.webp 864w" sizes="(max-width: 700px) 48vw, 33vw" width="360" height="480" alt="Seragam sekolah kemeja putih dengan celana dan rok biru dongker rapi di gantungan" loading="lazy" />
             <span class="gallery-tag">Seragam</span>
             <figcaption>Seragam Sekolah</figcaption>
           </figure>
           <figure class="gallery-item reveal" data-category="permak">
-            <img src="img/portfolio-ritsleting.webp" width="864" height="1152" alt="Penjahit menjahit dan mengganti ritsleting celana menggunakan mesin jahit" loading="lazy" />
+            <img src="img/portfolio-ritsleting.webp" srcset="img/portfolio-ritsleting-sm.webp 480w, img/portfolio-ritsleting.webp 864w" sizes="(max-width: 700px) 48vw, 33vw" width="360" height="480" alt="Penjahit menjahit dan mengganti ritsleting celana menggunakan mesin jahit" loading="lazy" />
             <span class="gallery-tag">Permak</span>
             <figcaption>Ganti Ritsleting</figcaption>
           </figure>
@@ -723,9 +720,47 @@
       </div>
     </section>
 
-    <!-- ==================================================
-         8. LOKASI & KONTAK (ROUNDED DARK FOREST CARD)
-    =================================================== -->
+    <section class="section section-surface" id="faq">
+      <div class="container">
+        <div class="section-bar reveal">
+          <div class="section-bar-left">
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Pertanyaan Umum</p>
+            <h2 class="section-title">Hal yang sering <em>ditanyakan</em></h2>
+          </div>
+          <div class="section-bar-right">
+            <p class="section-note">Informasi singkat seputar bahan kain, minimal pemesanan seragam, jadwal fitting, dan pengerjaan permak di Penjahit Jimmy.</p>
+          </div>
+        </div>
+
+        <div class="faq-grid">
+          <details class="faq-item reveal" open>
+            <summary>Apakah saya harus membawa bahan kain sendiri?</summary>
+            <p>Anda bebas membawa bahan kain sendiri saat datang ke toko. Jika belum memiliki kain, tim Penjahit Jimmy juga bisa membantu membelikan bahan pilihan sesuai model pakaian, kebutuhan acara, dan kisaran anggaran yang Anda inginkan.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Apakah Penjahit Jimmy menerima jahit busana wanita dan kebaya?</summary>
+            <p>Ya, selain jas, blazer, kemeja, dan celana bahan pria, kami juga melayani pembuatan kebaya wisuda, kebaya acara keluarga, gamis, serta busana formal wanita yang diukur langsung oleh tim penjahit dan dilengkapi tahap fitting.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Berapa minimal pemesanan untuk seragam kantor atau sekolah?</summary>
+            <p>Minimal pemesanan seragam dan konveksi adalah 6 pcs. Kami melayani pesanan skala kecil hingga partai besar untuk kantor, instansi, sekolah, maupun komunitas di Bandar Lampung, dengan pengukuran per orang agar setiap pemakai tetap nyaman.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Berapa lama pengerjaan permak dan ganti ritsleting?</summary>
+            <p>Untuk permak ringan seperti potong atau pendekkan celana, kecilkan pinggang, dan ganti ritsleting, pengerjaan bisa dimulai dari 1 hari sesuai antrean di toko. Untuk ubah model atau permak jas, jadwal selesai akan disepakati di awal.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Apakah ada tahap fitting sebelum pakaian selesai sepenuhnya?</summary>
+            <p>Ada. Untuk pesanan jahit custom seperti jas, kebaya, dan busana acara penting, kami menjadwalkan fitting sebelum tahap akhir agar bagian bahu, lingkar dada, lengan, dan panjang pakaian dapat disesuaikan hingga benar-benar pas di badan.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Di mana alamat lengkap dan jam buka Penjahit Jimmy?</summary>
+            <p>Toko kami berlokasi di Jl. Purnawirawan No. 11, LK. III, Langkapura, Bandar Lampung, Lampung. Buka setiap hari pukul 08.00 hingga 17.00 WIB. Anda dapat menghubungi WhatsApp 0813-6762-3939 terlebih dahulu sebelum datang untuk mengatur jadwal ukur badan.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <section class="section section-contact-wrap" id="kontak">
       <div class="container">
         <div class="contact-shell reveal">
@@ -780,7 +815,6 @@
             </div>
 
             <div class="map-box">
-              <!-- Titik koordinat listing Google Maps "Penjahit Jimmy | Tailor & Konveksi" (-5.3879873, 105.2234358) -->
               <iframe
                 src="https://www.google.com/maps?q=-5.3879873,105.2234358&z=18&hl=id&output=embed"
                 title="Peta lokasi Penjahit Jimmy di Jl. Purnawirawan No. 11, Langkapura, Bandar Lampung"
@@ -794,15 +828,12 @@
     </section>
   </main>
 
-  <!-- ==================================================
-       9. FOOTER
-  =================================================== -->
   <footer class="footer">
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand-col">
           <a href="#beranda" class="brand">
-            <span class="brand-mark"><svg aria-hidden="true"><use href="#logo-mark" /></svg></span>
+            <span class="brand-mark"><img src="img/logo-lime.svg" width="44" height="44" loading="lazy" alt="" aria-hidden="true" /></span>
             <span class="brand-text">
               <span class="brand-name">PENJAHIT JIMMY</span>
               <span class="brand-sub">Tailor &amp; Konveksi</span>
@@ -812,11 +843,12 @@
         </div>
 
         <nav class="footer-nav" aria-label="Tautan cepat">
-          <a href="#tentang">Tentang</a>
-          <a href="#layanan">Layanan</a>
-          <a href="#proses">Proses</a>
+          <a href="#tentang">Tentang Kami</a>
+          <a href="#layanan">Layanan Jahit</a>
+          <a href="#proses">Cara Pesan</a>
           <a href="#portofolio">Portofolio</a>
-          <a href="#kontak">Kontak</a>
+          <a href="#faq">Pertanyaan Umum</a>
+          <a href="#kontak">Hubungi Kami</a>
         </nav>
 
         <div class="footer-social">
@@ -827,29 +859,30 @@
       </div>
 
       <div class="footer-bottom">
-        <p class="copyright">© 2026 Penjahit Jimmy, Tailor &amp; Konveksi. Bandar Lampung.</p>
-        <a href="#beranda" class="back-top-link">Kembali ke Atas ↑</a>
+        <p class="copyright">© <time datetime="2026-12-31">2026</time> Penjahit Jimmy, Tailor &amp; Konveksi. Bandar Lampung.</p>
+        <div class="footer-legal">
+          <a href="/privacy.html">Kebijakan Privasi</a>
+          <a href="/terms.html">Syarat &amp; Ketentuan</a>
+          <a href="#beranda" class="back-top-link">Kembali ke Atas ↑</a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- FLOATING WHATSAPP BUTTON -->
   <a href="https://wa.me/6281367623939" target="_blank" rel="noopener" class="wa-float" data-wa="umum">
     <svg aria-hidden="true"><use href="#icon-wa" /></svg>
     <span class="wa-tooltip">Tanya Penjahit Jimmy</span>
   </a>
 
-  <!-- BACK TO TOP -->
   <button class="back-top" id="backTop" aria-label="Kembali ke atas">↑</button>
 
-  <!-- LIGHTBOX MODAL -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto" hidden>
     <button class="lb-close" id="lbClose" aria-label="Tutup pratinjau foto">&times;</button>
     <button class="lb-nav lb-prev" id="lbPrev" aria-label="Foto sebelumnya">
       <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-chevron-left" /></svg>
     </button>
     <figure class="lb-figure">
-      <img id="lbImg" src="" alt="" />
+      <img id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1" height="1" alt="Pratinjau foto portofolio" />
       <figcaption id="lbCaption"></figcaption>
     </figure>
     <button class="lb-nav lb-next" id="lbNext" aria-label="Foto berikutnya">
@@ -857,42 +890,16 @@
     </button>
   </div>
 
-  <!-- SVG SPRITE RINGAN (IKON UI + LOGO MARK PENJAHIT JIMMY SAJA, < 4KB) -->
   <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
-    <symbol id="icon-arrow-tr" viewBox="0 0 16 16">
-      <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="icon-chevron-left" viewBox="0 0 20 20">
-      <path d="M12.5 4.5L7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="icon-chevron-right" viewBox="0 0 20 20">
-      <path d="M7.5 4.5L13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="icon-phone" viewBox="0 0 24 24">
-      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="icon-pin" viewBox="0 0 24 24">
-      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z" fill="none" stroke="currentColor" stroke-width="1.8"/>
-      <circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
-    </symbol>
-    <symbol id="icon-ig" viewBox="0 0 24 24">
-      <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
-      <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
-      <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/>
-    </symbol>
-    <symbol id="icon-shield-check" viewBox="0 0 20 20">
-      <path d="M10 2l6.5 2.6v5.2c0 4-2.8 7-6.5 8.2-3.7-1.2-6.5-4.2-6.5-8.2V4.6L10 2z" fill="#C5F162" fill-opacity="0.22" stroke="#C5F162" stroke-width="1.4" stroke-linejoin="round"/>
-      <path d="M7.2 10.1l1.9 1.9 3.8-4" fill="none" stroke="#C5F162" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="icon-wa" viewBox="0 0 24 24">
-      <path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.43 9.43 0 0 1-4.8-1.31l-.35-.2-3.57.93.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.24-9.44 9.45-9.44a9.38 9.38 0 0 1 6.68 2.77 9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.44-9.45 9.44zm8.04-17.48A11.3 11.3 0 0 0 12.05.7C5.78.7.68 5.8.68 12.06c0 2 .52 3.96 1.52 5.68L.58 23.3l5.7-1.5a11.33 11.33 0 0 0 5.77 1.47c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.9-3.33-8.04z"/>
-    </symbol>
-    <symbol id="logo-mark" viewBox="0 0 7701 7701">
-      <path d="M2473.76,6331.011c-167.927,-55.169 -286.726,-158.746 -356.399,-310.732c-69.672,-151.986 -64.54,-349.64 15.399,-592.963c14.637,-44.552 30.987,-88.541 49.05,-131.967c18.064,-43.426 38.967,-89.716 62.709,-138.871c118.762,-234.365 291.856,-434.742 519.282,-601.133c227.426,-166.391 488.39,-293.287 782.891,-380.688c294.501,-87.401 601.476,-126.089 920.925,-116.065c10.182,-19.437 18.37,-38.579 24.562,-57.428c6.192,-18.849 49.821,-151.648 49.821,-151.648c40.532,-123.375 78.163,-258.144 112.893,-404.308c34.73,-146.164 51.798,-287.689 51.206,-424.574c-0.593,-136.885 -29.923,-258.532 -87.991,-364.939c-58.068,-106.407 -160.784,-183.817 -308.148,-232.231c-13.708,-4.504 -28.273,-9.289 -43.695,-14.355c-15.422,-5.067 -32.263,-8.701 -50.525,-10.903c-181.536,-36.858 -365.408,-20.377 -551.616,49.444c-186.208,69.821 -357.127,179.786 -512.757,329.896c-155.63,150.11 -280.931,323.474 -375.901,520.091c-11.308,22.864 -21.197,44.295 -29.666,64.295c-8.469,20 -15.518,38.567 -21.148,55.702c-47.288,143.937 -34.947,227.728 37.022,251.371c20.562,6.755 47.367,6.069 80.413,-2.059c4.553,-2.301 10.257,-2.326 17.111,-0.074c10.281,3.378 12.607,13.634 6.978,30.77c-9.007,27.417 -42.505,62.924 -100.494,106.523c-57.989,43.599 -128.083,57.591 -210.283,41.977l-35.984,-11.822c-78.823,-25.896 -121.54,-77.899 -128.152,-156.011c-6.612,-78.112 3.592,-158.292 30.614,-240.542c6.755,-20.562 13.229,-40.268 19.422,-59.117c6.192,-18.849 13.817,-36.278 22.873,-52.288c80.235,-174.88 195.597,-338.219 346.087,-490.018c150.49,-151.799 317.908,-280.001 502.253,-384.606c184.346,-104.605 373.687,-175.295 568.022,-212.069c194.336,-36.775 375.467,-27.578 543.394,27.591l30.844,10.133c202.197,66.428 350.359,167.311 444.485,302.651c94.126,135.34 150.69,289.664 169.693,462.973c19.002,173.309 12.645,351.576 -19.073,534.801c-31.717,183.225 -74.598,357.087 -128.641,521.587l-1.689,5.141c67.366,14.538 135.308,30.214 203.824,47.028c68.517,16.814 135.332,35.917 200.447,57.309c37.698,12.385 76.828,26.189 117.39,41.414c40.562,15.224 80.842,31.305 120.841,48.243c53.707,21.441 76.62,44.157 68.739,68.146c-9.007,27.417 -40.927,32.118 -95.761,14.103l-15.422,-5.067c-27.417,-9.007 -56.265,-19.434 -86.546,-31.281c-30.281,-11.847 -59.129,-22.273 -86.546,-31.281c-75.396,-24.77 -151.917,-46.112 -229.565,-64.028c-77.647,-17.916 -154.707,-31.841 -231.179,-41.776c-7.881,23.99 -16.056,45.984 -24.525,65.984c-8.469,20 -16.081,40.28 -22.836,60.843c-46.26,117.696 -114.392,255.734 -204.394,414.116c-90.002,158.381 -196.809,321.683 -320.421,489.906c-123.611,168.223 -258.949,328.797 -406.011,481.722c-147.063,152.925 -300.491,284.773 -460.284,395.546c-159.793,110.773 -321.73,187.618 -485.81,230.535c-164.08,42.918 -326.656,37.918 -487.728,-14.999Zm28.414,-155.833c147.364,48.413 297.602,36.07 450.714,-37.029c153.112,-73.1 303.199,-186.112 450.262,-339.036c147.063,-152.925 285.484,-325.775 415.263,-518.55c129.779,-192.775 245.299,-385.489 346.561,-578.141c101.261,-192.652 184.079,-363.835 248.452,-513.55c-274.847,16.02 -535.838,70.764 -782.972,164.234c-247.134,93.47 -466.766,215.909 -658.894,367.317c-192.128,151.409 -345.396,320.331 -459.803,506.765c-75.879,126.95 -131.833,245.258 -167.862,354.924c-51.791,157.645 -61.492,288.301 -29.103,391.968c32.389,103.666 94.85,170.699 187.381,201.098Z" style="fill:currentColor;fill-rule:nonzero;"/>
-      <path d="M4495.33,1217.82l39.167,312.094l308.922,59.192l-284.716,133.692l39.167,312.094l-215.131,-229.468l-284.716,133.692l151.758,-275.511l-215.131,-229.468l308.922,59.192l151.758,-275.511Z" style="fill:currentColor;"/>
-    </symbol>
+    <symbol id="icon-arrow-tr" viewBox="0 0 16 16"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-chevron-left" viewBox="0 0 20 20"><path d="M12.5 4.5L7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-chevron-right" viewBox="0 0 20 20"><path d="M7.5 4.5L13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="icon-ig" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="icon-shield-check" viewBox="0 0 20 20"><path d="M10 2l6.5 2.6v5.2c0 4-2.8 7-6.5 8.2-3.7-1.2-6.5-4.2-6.5-8.2V4.6L10 2z" fill="#C5F162" fill-opacity="0.22" stroke="#C5F162" stroke-width="1.4" stroke-linejoin="round"/><path d="M7.2 10.1l1.9 1.9 3.8-4" fill="none" stroke="#C5F162" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.43 9.43 0 0 1-4.8-1.31l-.35-.2-3.57.93.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.24-9.44 9.45-9.44a9.38 9.38 0 0 1 6.68 2.77 9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.44-9.45 9.44zm8.04-17.48A11.3 11.3 0 0 0 12.05.7C5.78.7.68 5.8.68 12.06c0 2 .52 3.96 1.52 5.68L.58 23.3l5.7-1.5a11.33 11.33 0 0 0 5.77 1.47c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.9-3.33-8.04z"/></symbol>
   </svg>
-
   <script src="js/main.js"></script>
 </body>
 </html>

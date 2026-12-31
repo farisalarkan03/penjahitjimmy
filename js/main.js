@@ -27,6 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initSmoothScroll();
   initActiveMenu();
   initSlider();
+  initBrandsMarquee();
   initServicesCarousel();
   initPortfolioFilter();
   initLightbox();
@@ -154,7 +155,7 @@ function initSlider() {
 
   let dots = dotsWrap.querySelectorAll('button');
   if (dots.length !== slides.length) {
-    dotsWrap.innerHTML = '';
+    dotsWrap.replaceChildren();
     slides.forEach((_, i) => {
       const dot = document.createElement('button');
       dot.type = 'button';
@@ -211,6 +212,19 @@ function initSlider() {
 
   goTo(0);
   start();
+}
+
+/* ---------- Marquee logo brand (duplikasi DOM untuk loop mulus di mobile) ---------- */
+function initBrandsMarquee() {
+  const track = document.getElementById('brandsTrack');
+  if (!track || track.children.length > 1) return;
+  const first = track.firstElementChild;
+  if (!first) return;
+  const clone = first.cloneNode(true);
+  clone.classList.add('brands-group-clone');
+  clone.setAttribute('aria-hidden', 'true');
+  clone.querySelectorAll('img').forEach(img => { img.alt = ''; });
+  track.appendChild(clone);
 }
 
 /* ---------- Carousel Layanan ---------- */
