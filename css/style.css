@@ -81,6 +81,21 @@ h1 em, h2 em {
 
 :focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
 
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 999;
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+  color: var(--lime);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: top 0.2s;
+}
+.skip-link:focus { top: 16px; }
+
 .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 24px; }
 
 /* ---------- Eyebrow dengan titik hijau ---------- */
@@ -543,7 +558,9 @@ h1 em, h2 em {
   width: auto;
   max-width: 132px;
   display: block;
+  transition: filter 0.25s var(--ease);
 }
+.brand-item:hover .partner-svg { filter: brightness(0.28); }
 
 @keyframes brandsMarquee {
   from { transform: translateX(0); }

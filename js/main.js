@@ -152,14 +152,19 @@ function initSlider() {
   let current = 0;
   let timer = null;
 
-  slides.forEach((_, i) => {
-    const dot = document.createElement('button');
-    dot.setAttribute('role', 'tab');
-    dot.setAttribute('aria-label', `Tampilkan foto ${i + 1} dari ${slides.length}`);
-    dot.addEventListener('click', () => { goTo(i); restart(); });
-    dotsWrap.appendChild(dot);
-  });
-  const dots = dotsWrap.querySelectorAll('button');
+  let dots = dotsWrap.querySelectorAll('button');
+  if (dots.length !== slides.length) {
+    dotsWrap.innerHTML = '';
+    slides.forEach((_, i) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('role', 'tab');
+      dot.setAttribute('aria-label', `Tampilkan foto ${i + 1} dari ${slides.length}`);
+      dotsWrap.appendChild(dot);
+    });
+    dots = dotsWrap.querySelectorAll('button');
+  }
+  dots.forEach((dot, i) => dot.addEventListener('click', () => { goTo(i); restart(); }));
 
   function goTo(index) {
     slides[current].classList.remove('active');
